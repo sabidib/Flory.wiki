@@ -7,15 +7,17 @@ By default, the build.py concatenates all the source files and then minifies the
 
 
 
-`build.py [options]`
+```
+build.py [options]
 
 Options:
- 
- - `-h, --help`       show this help message and exit
- - `-m, --minify`     minify the output.
- - `-d, --demo`      build the demos.
- - `-n, --no_source`  do not build the base source file.
-
+  -h, --help       show this help message and exit
+  -m, --minify     minify the output.
+  -d, --demo       build the demos.
+  -n, --no_source  do not build the base source file.
+  -q, --quiet      produces no output except for success or fail message.
+  -v, --verbose    produces more output information.
+```
 ##Choosing sources to include
 build.py makes use of JSON files to indicate the sources file locations and the order of their include.
 
