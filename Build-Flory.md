@@ -1,3 +1,5 @@
+To facilitate development, Flory classes are split up into different files to combine them along with external libraries, utils/build.py is used to build the files. 
+
 Build.py usage 
 ====
 By default, the build.py concatenates all the source files and then minifies them using [Google's Closure Compiler](https://github.com/google/closure-compiler). You can additionally specify to build the demos or to avoid minifying.
